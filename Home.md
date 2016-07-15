@@ -10,3 +10,5 @@ Here you can add suggestions for functions which you would like to see in the rG
       * `file`: file name of GeoPackage file which should be read
       
 3. PLEASE ADD
+
+[Examples](#Examples)
